@@ -1,0 +1,35 @@
+{
+    "raw_features": [
+        "Pclass",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Fare",
+        "Embarked"
+    ],
+    "engineered_features": [
+        "Pclass",
+        "Sex",
+        "Age",
+        "SibSp",
+        "Parch",
+        "Fare",
+        "Embarked",
+        "Title",
+        "FamilySize",
+        "IsAlone",
+        "CabinKnown",
+        "AgeBin",
+        "FareBin"
+    ],
+    "target": "Survived",
+    "best_tabnet_threshold": 0.3,
+    "sklearn_model_names": [
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost",
+        "MLP"
+    ],
+    "tabnet_model_name": "TabNet"
+}

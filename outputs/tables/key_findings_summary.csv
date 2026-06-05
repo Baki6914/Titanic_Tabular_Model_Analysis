@@ -1,0 +1,7 @@
+Finding,Evidence
+Feature engineering generally improved model performance.,"Engineered feature set improved ROC-AUC for XGBoost, Gradient Boosting, Logistic Regression, and MLP."
+XGBoost achieved the best overall cross-validation performance.,XGBoost with engineered features reached the highest mean ROC-AUC.
+MLP did not outperform classical tabular models.,"MLP had lower ROC-AUC than XGBoost, Gradient Boosting, Logistic Regression, and TabNet."
+TabNet outperformed the standard MLP.,TabNet achieved higher ROC-AUC and better Brier Score than MLP.
+TabNet recall improved with threshold adjustment.,Lowering the threshold from 0.50 to 0.30 increased recall and F1-score.
+Explainability results were consistent across models.,"Sex, Title, Pclass, CabinKnown, Fare, Age, and FamilySize appeared as important features."
